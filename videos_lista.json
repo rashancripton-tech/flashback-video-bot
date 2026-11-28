@@ -229,7 +229,9 @@
     "titulo": "Queen - Somebody To Love (Official Video)",
     "url": "https://www.youtube.com/watch?v=kijpcUv-b8M",
     "duracao": 310,
-    "processado": false
+    "processado": true,
+    "data_processamento": "2026-11-28 19:50:46",
+    "proxy_usado": "191.5.38.6"
   },
   {
     "artista": "Bon Jovi",
