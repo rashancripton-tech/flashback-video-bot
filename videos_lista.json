@@ -247,7 +247,9 @@
     "titulo": "Duran Duran - Black Moonlight (Official Music Video)",
     "url": "https://www.youtube.com/watch?v=SXYkI64WK3g",
     "duracao": 205,
-    "processado": false
+    "processado": true,
+    "data_processamento": "2026-12-01 01:02:15",
+    "proxy_usado": "187.49.178.237"
   },
   {
     "artista": "Cyndi Lauper",
