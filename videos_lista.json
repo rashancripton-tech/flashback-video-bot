@@ -58,7 +58,9 @@
     "titulo": "Depeche Mode - In Your Room (Official Video)",
     "url": "https://www.youtube.com/watch?v=cGvZyrhObrg",
     "duracao": 290,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-08 23:20:10"
   },
   {
     "artista": "Depeche Mode",
