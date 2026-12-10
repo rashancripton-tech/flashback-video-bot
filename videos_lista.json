@@ -67,7 +67,9 @@
     "titulo": "Depeche Mode - Never Let Me Down Again (Remastered)",
     "url": "https://www.youtube.com/watch?v=snILjFUkk_A",
     "duracao": 266,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-10 02:32:58"
   },
   {
     "artista": "Bruce Springsteen",
