@@ -85,7 +85,9 @@
     "titulo": "Bruce Springsteen - I'm On Fire (Official Video)",
     "url": "https://www.youtube.com/watch?v=lrpXArn3hII",
     "duracao": 211,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-12 05:21:05"
   },
   {
     "artista": "Billy Idol",
