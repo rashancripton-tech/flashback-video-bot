@@ -94,7 +94,9 @@
     "titulo": "Billy Idol - Dancing With Myself",
     "url": "https://www.youtube.com/watch?v=FG1NrQYXjLU",
     "duracao": 204,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-13 04:07:15"
   },
   {
     "artista": "AC/DC",
