@@ -103,7 +103,9 @@
     "titulo": "AC/DC - Thunderstruck (Official Video)",
     "url": "https://www.youtube.com/watch?v=v2AC41dglnM",
     "duracao": 293,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-14 03:27:40"
   },
   {
     "artista": "A-ha",
