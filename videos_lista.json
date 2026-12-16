@@ -130,7 +130,9 @@
     "titulo": "Whitney Houston - I Have Nothing (Official HD Video)",
     "url": "https://www.youtube.com/watch?v=FxYw0XPEoKE",
     "duracao": 291,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-16 21:02:28"
   },
   {
     "artista": "Pet Shop Boys",
