@@ -139,7 +139,9 @@
     "titulo": "Pet Shop Boys - Always on my mind (Official Video) [4k Upgrade]",
     "url": "https://www.youtube.com/watch?v=bDMCwSP5nf0",
     "duracao": 313,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-17 17:52:40"
   },
   {
     "artista": "Cyndi Lauper",
