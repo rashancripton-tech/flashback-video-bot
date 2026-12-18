@@ -148,7 +148,9 @@
     "titulo": "Cyndi Lauper - True Colors (Official HD Video)",
     "url": "https://www.youtube.com/watch?v=LPn0KFlbqX8",
     "duracao": 247,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-18 17:38:07"
   },
   {
     "artista": "Phil Collins",
