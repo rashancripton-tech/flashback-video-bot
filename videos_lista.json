@@ -157,7 +157,9 @@
     "titulo": "Phil Collins - In The Air Tonight (Official Music Video) [HD Upgrade]",
     "url": "https://www.youtube.com/watch?v=YkADj0TPrJA",
     "duracao": 283,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-19 16:45:07"
   },
   {
     "artista": "George Michael",
