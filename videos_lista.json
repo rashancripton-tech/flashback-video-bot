@@ -166,7 +166,9 @@
     "titulo": "George Michael - Careless Whisper (Official Video)",
     "url": "https://www.youtube.com/watch?v=izGwDsrQ1eQ",
     "duracao": 301,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-20 17:00:03"
   },
   {
     "artista": "A-ha",
