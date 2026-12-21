@@ -175,7 +175,9 @@
     "titulo": "a-ha - Take On Me (Official Video) [4K]",
     "url": "https://www.youtube.com/watch?v=djV11Xbc914",
     "duracao": 244,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-21 21:03:21"
   },
   {
     "artista": "The Police",
