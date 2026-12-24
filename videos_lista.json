@@ -193,7 +193,9 @@
     "titulo": "Metallica: Lux Æterna (Official Music Video)",
     "url": "https://www.youtube.com/watch?v=_u-7rWKnVVo",
     "duracao": 211,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-24 18:31:38"
   },
   {
     "artista": "Bruce Springsteen",
