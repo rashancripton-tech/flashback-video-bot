@@ -202,7 +202,9 @@
     "titulo": "Bruce Springsteen - Glory Days (Official Video)",
     "url": "https://www.youtube.com/watch?v=6vQpW9XRiyM",
     "duracao": 342,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-25 18:33:25"
   },
   {
     "artista": "Lionel Richie",
