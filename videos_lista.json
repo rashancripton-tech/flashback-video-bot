@@ -211,7 +211,9 @@
     "titulo": "Lionel Richie - All Night Long (All Night)",
     "url": "https://www.youtube.com/watch?v=nqAvFx3NxUM",
     "duracao": 229,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-26 17:35:54"
   },
   {
     "artista": "U2",
