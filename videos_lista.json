@@ -229,7 +229,9 @@
     "titulo": "Pet Shop Boys - It's A Sin (Official Video) [HD REMASTERED]",
     "url": "https://www.youtube.com/watch?v=dRHetRTOD1Q",
     "duracao": 301,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-28 22:14:47"
   },
   {
     "artista": "Cyndi Lauper",
