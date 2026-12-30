@@ -247,7 +247,9 @@
     "titulo": "Van Halen - (Oh) Pretty Woman (Official Music Video)",
     "url": "https://www.youtube.com/watch?v=FWQRDI7mTyw",
     "duracao": 274,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2026-12-30 23:55:14"
   },
   {
     "artista": "Bruce Springsteen",
