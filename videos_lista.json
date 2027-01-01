@@ -4,7 +4,9 @@
     "titulo": "The Cure - Lullaby",
     "url": "https://www.youtube.com/watch?v=ijxk-fgcg7c",
     "duracao": 249,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2027-01-01 19:43:26"
   },
   {
     "artista": "Billy Idol",
