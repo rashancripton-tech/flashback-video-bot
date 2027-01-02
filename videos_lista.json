@@ -13,7 +13,9 @@
     "titulo": "Billy Idol - White Wedding Pt 1",
     "url": "https://www.youtube.com/watch?v=AAZQaYKZMTI",
     "duracao": 211,
-    "processado": false
+    "processado": true,
+    "erro": "Falha em todos os 10 proxies",
+    "data_processamento": "2027-01-02 18:12:53"
   },
   {
     "artista": "Prince",
